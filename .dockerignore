@@ -1,0 +1,12 @@
+node_modules
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+build_docker.sh
+run_docker.sh
+*.log
+.DS_Store
+dist
+build
